@@ -1,0 +1,20 @@
+<resources>
+    <color name="screen_background">#141418</color>
+    <color name="text_primary">#E6FFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_muted">#99FFFFFF</color>
+    <color name="text_white">#FFFFFFFF</color>
+    <color name="text_problem">#FFFF8A80</color>
+    <color name="banner_ok">#2E7D32</color>
+    <color name="banner_problem">#C62828</color>
+    <color name="control_fill">#2A2A30</color>
+    <color name="control_fill_focused">#4A4A55</color>
+    <color name="control_outline">#3A3A44</color>
+    <color name="control_outline_focused">#FFFFFF</color>
+    <color name="field_fill">#1F1F26</color>
+    <color name="overlay_text_primary">#FFFFFFFF</color>
+    <color name="overlay_text_secondary">#A6FFFFFF</color>
+    <color name="overlay_text_shadow">#B3000000</color>
+    <color name="overlay_bar_track">#33FFFFFF</color>
+    <color name="overlay_bar_fill">#F2FFFFFF</color>
+</resources>

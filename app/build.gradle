@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.hendrig.networkvolume'
+    compileSdk 35
+    defaultConfig {
+        applicationId "com.hendrig.networkvolume"
+        minSdk 26
+        targetSdk 35
+        versionCode 2
+        versionName "1.1"
+    }
+    buildTypes {
+        release {
+            // No code shrinking: the app is tiny and the only reflection targets a framework class.
+            minifyEnabled false
+            // No signing config: release builds come out unsigned.
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

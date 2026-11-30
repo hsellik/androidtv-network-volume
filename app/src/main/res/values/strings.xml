@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Network Volume</string>
+    <string name="service_description">Sets the receiver\'s volume over the network from the TV remote\'s volume keys and shows the real level on screen.</string>
+
+    <!-- On-screen level badge -->
+    <string name="overlay_caption">RECEIVER</string>
+    <string name="overlay_unit_db">dB</string>
+    <string name="overlay_muted">Muted</string>
+    <string name="overlay_receiver_off">Off</string>
+
+    <!-- Settings screen -->
+    <string name="banner_cec_off">TV\'s HDMI-CEC volume control is off ✓  this app controls the receiver</string>
+    <string name="banner_cec_on">TV\'s HDMI-CEC volume control is on ✗  the TV and this app both send volume to the receiver. Run the first command under Setup once from a computer.</string>
+    <string name="heading_status">Status</string>
+    <string name="heading_receiver_ip">Receiver IP address</string>
+    <string name="heading_setup">Setup</string>
+    <string name="status_receiver_not_set">Receiver: enter its IP address below</string>
+    <string name="status_receiver_checking">Receiver %1$s: checking…</string>
+    <string name="status_receiver_unreachable">Receiver %1$s: not reachable</string>
+    <string name="status_receiver_standby">Receiver %1$s: standby</string>
+    <string name="status_receiver_on">Receiver %1$s: on, %2$s</string>
+    <string name="status_receiver_muted_suffix">, muted</string>
+    <string name="status_service_on">Volume control: on</string>
+    <string name="status_service_off">Volume control: off. Press \"Open accessibility settings\" and switch on Network Volume</string>
+    <string name="hint_steps">Each press moves the receiver 1 dB. Holding the key repeats about 10 times a second.</string>
+    <string name="button_save">Save</string>
+    <string name="button_open_accessibility_settings">Open accessibility settings</string>
+    <string name="hint_cec_off">Run once from a computer connected to the TV with adb. It switches off the TV\'s HDMI-CEC volume control, so the TV stops sending its own volume commands to the receiver. Stays off after reboots and after uninstalling this app.</string>
+    <string name="command_cec_off" translatable="false">adb shell cmd hdmi_control cec_setting set volume_control_enabled 0</string>
+    <string name="hint_cec_on">To give the TV remote back to HDMI-CEC (for a soundbar, or without this app):</string>
+    <string name="command_cec_on" translatable="false">adb shell cmd hdmi_control cec_setting set volume_control_enabled 1</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 48dp / 27dp margins keep everything inside the TV's overscan-safe area at 1080p. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:paddingLeft="48dp" android:paddingRight="48dp" android:paddingTop="27dp" android:paddingBottom="27dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+        <TextView style="@style/Text.Title" android:text="@string/app_name"/>
+        <TextView style="@style/Text.Subtitle" android:text="@string/service_description"/>
+        <TextView android:id="@+id/cec_volume_control_banner" style="@style/Text.Banner"/>
+
+        <TextView style="@style/Text.Heading" android:text="@string/heading_status"/>
+        <TextView android:id="@+id/receiver_status_row" style="@style/Text.StatusRow"/>
+        <TextView android:id="@+id/service_status_row" style="@style/Text.StatusRow"/>
+        <TextView style="@style/Text.Hint" android:text="@string/hint_steps"/>
+
+
+        <TextView style="@style/Text.Heading" android:text="@string/heading_receiver_ip"/>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <EditText android:id="@+id/receiver_ip_field" style="@style/Widget.TvTextField"
+                android:inputType="numberDecimal" android:digits="0123456789." android:imeOptions="actionDone"
+                android:importantForAutofill="no"/>
+            <Button android:id="@+id/save_receiver_ip_button" style="@style/Widget.TvButton" android:text="@string/button_save"/>
+        </LinearLayout>
+
+        <TextView style="@style/Text.Heading" android:text="@string/heading_setup"/>
+        <Button android:id="@+id/open_accessibility_settings_button" style="@style/Widget.TvButton" android:text="@string/button_open_accessibility_settings"/>
+        <TextView style="@style/Text.Hint" android:text="@string/hint_cec_off"/>
+        <TextView style="@style/Text.Command" android:text="@string/command_cec_off"/>
+        <TextView style="@style/Text.Hint" android:text="@string/hint_cec_on"/>
+        <TextView style="@style/Text.Command" android:text="@string/command_cec_on"/>
+    </LinearLayout>
+</ScrollView>

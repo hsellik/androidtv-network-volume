@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- packageNames limits the (unused) event stream to this app so the system delivers almost nothing.
+     See NetworkVolumeAccessibilityService for what the service is for. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:packageNames="com.hendrig.networkvolume"
+    android:description="@string/service_description" />
